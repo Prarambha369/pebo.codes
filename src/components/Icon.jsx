@@ -1,11 +1,5 @@
 // Inline SVG icon set — no external dependency. Each path inherits currentColor.
 const PATHS = {
-  studio: (
-    <>
-      <path d="M3 7.5 12 3l9 4.5-9 4.5-9-4.5Z" />
-      <path d="M3 12l9 4.5 9-4.5M3 16.5 12 21l9-4.5" />
-    </>
-  ),
   linkedin: (
     <>
       <path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z" />
