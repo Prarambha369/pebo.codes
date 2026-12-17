@@ -61,12 +61,6 @@ export const site = {
       href: 'https://prarambha.xyz',
     },
     {
-      id: 'parom',
-      label: 'parom.studio',
-      icon: 'studio',
-      href: 'https://parom.studio',
-    },
-    {
       id: 'github',
       label: 'GitHub',
       icon: 'github',
