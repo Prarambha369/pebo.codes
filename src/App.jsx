@@ -145,12 +145,9 @@ function App() {
         inert={mainInert}
       >
         <ProfileCard site={site} />
-        <JourneySection journey={site.journey} />
+        {site.journey?.milestones?.length ? <JourneySection journey={site.journey} /> : null}
         <footer className="site-footer">
-          <p>
-            © {new Date().getFullYear()} {site.identity.name}. Links and presence update gracefully if
-            services are unavailable.
-          </p>
+          <p>© {new Date().getFullYear()} {site.identity.name}.</p>
         </footer>
       </main>
 

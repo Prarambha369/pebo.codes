@@ -70,56 +70,40 @@ export const site = {
       id: 'github',
       label: 'GitHub',
       icon: 'github',
-      href: 'https://github.com/your-handle', // TODO: replace
+      href: 'https://github.com/Prarambha369',
     },
     {
       id: 'linkedin',
       label: 'LinkedIn',
       icon: 'linkedin',
-      href: 'https://www.linkedin.com/in/your-handle', // TODO: replace
+      href: 'https://www.linkedin.com/in/misterbashyal/',
     },
     {
       id: 'x',
       label: 'X',
       icon: 'x',
-      href: 'https://x.com/your-handle', // TODO: replace
+      href: 'https://x.com/MisterBashyal',
     },
     {
       id: 'instagram',
       label: 'Instagram',
       icon: 'instagram',
-      href: 'https://www.instagram.com/your-handle', // TODO: replace
-    },
-    {
-      id: 'discord',
-      label: 'Discord',
-      icon: 'discord',
-      href: 'https://discord.gg/your-invite', // TODO: replace with profile/invite
+      href: 'https://www.instagram.com/prarambha369',
     },
   ],
   journey: {
     id: 'journey',
     title: 'Journey',
-    intro:
-      'A snapshot of where I have been and where I am headed. Replace this placeholder copy with your real milestones.',
-    milestones: [
-      { period: 'Now', text: 'Building and shipping focused digital experiences.' },
-      { period: 'Recent', text: 'Exploring immersive web, product design, and creative engineering.' },
-      { period: 'Next', text: 'Open to impactful collaborations and opportunities.' },
-    ],
-  },
-  discord: {
-    userId: '', // TODO: add Discord user ID for Lanyard presence
-    lanyardBaseUrl: 'https://api.lanyard.rest/v1/users',
-    enabled: true,
-    pollIntervalMs: 30000,
+    intro: '',
+    milestones: [],
   },
   media: {
     sources: [
-      // Full-length (~3 min) H.264 1080p — universally supported, ~36MB.
+      // Full-length (~3 min) H.264 720p background loop, no audio track — ~12MB.
       { src: '/media/hero.mp4', type: 'video/mp4' },
     ],
     poster: '/media/hero-poster.jpg',
+    // 8D ambient track, stereo MP3 — ~4.5MB.
     audioSrc: '/media/ambient-8d.mp3',
     audioOptional: true,
     reducedMotionRespect: true,
