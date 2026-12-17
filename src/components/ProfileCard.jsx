@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 import Icon from './Icon'
-import DiscordStatus from './DiscordStatus'
 import { useTypewriter } from '../hooks/useTypewriter'
 import { useTilt } from '../hooks/useTilt'
 
@@ -116,7 +115,6 @@ export default function ProfileCard({ site }) {
           </nav>
         ) : null}
 
-        <DiscordStatus />
       </div>
     </section>
   )
